@@ -1,11 +1,8 @@
 ### Hi, I'm Milton
 
-Backend software engineer with 7+ years of experience building production systems, solving complex business problems, and applying intelligent automation.
+I build backend systems that keep working when things go wrong: retries, duplicates, partial failures, and the 3 a.m. edge cases. Lately I'm focused on how AI agents fit into that work without lowering the bar on correctness.
 
-- **Focus:** distributed systems, software architecture, and agentic engineering
-- **Primary stack:** .NET · C# · SQL Server
-- **Based in:** Philadelphia, PA · open to engineering opportunities, remote preferred
+**Start here**
 
-I write about backend engineering, distributed systems, and agentic AI on [my blog](https://miltonmurray.github.io/blog/), and share case studies of systems I've built on [my site](https://miltonmurray.github.io/work/).
-
-**Connect:** [Website](https://miltonmurray.github.io) · [LinkedIn](https://www.linkedin.com/in/miltonmurray/) · [X](https://x.com/buildinstealth) · [Contact](https://miltonmurray.github.io/#contact)
+- [Case studies](https://miltonmurray.github.io/work/): systems I've designed, the tradeoffs, and the results
+- [Blog](https://miltonmurray.github.io/blog/): notes on distributed systems and agentic engineering
