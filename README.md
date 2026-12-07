@@ -1,4 +1,4 @@
-<a href="https://miltonmurray.github.io"><img src="assets/banner.png" alt="Milton Murray, backend software engineer: distributed systems and agentic engineering." width="100%"></a>
+<a href="https://miltonmurray.github.io"><img src="assets/profile-banner.png" alt="Milton Murray, backend software engineer: distributed systems and agentic engineering." width="100%"></a>
 
 ### Hi, I'm Milton
 
